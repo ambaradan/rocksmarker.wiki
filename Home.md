@@ -1,1 +1,2 @@
-Welcome to the rocksmarker wiki!
+<!-- vale off -->
+# Rocksmarker - Neovim Markdown IDE
