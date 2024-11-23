@@ -14,5 +14,20 @@ L'idea nasce dalla curiosità di sviluppare una configurazione di Neovim che non
 
 ## Componenti principali
 
-* **Neovim** è un moderno editor di testo per terminali nato da un fork di Vim che pur condividendone le caratteristiche fondamentali amplia la sua estensibilità, consentendo di personalizzare ulteriormente Neovim in base alle proprie esigenze (plugins, aspetto, etc.)
-* **rocks.nvim** è un plugin manager per Neovim che si pone come obiettivo di rivoluzionare la gestione dei plugin di Neovim semplificando il modo in cui utenti e sviluppatori gestiscono plugin e dipendenze, integrandosi direttamente con luarocks
+* **Neovim** - moderno editor di testo per terminali nato da un fork di Vim che pur condividendone le caratteristiche fondamentali amplia la sua estensibilità, consentendo di personalizzare ulteriormente Neovim in base alle proprie esigenze (plugins, aspetto, etc.)
+* **rocks.nvim** - plugin manager per Neovim che si pone come obiettivo di rivoluzionare la gestione dei plugin di Neovim semplificando il modo in cui utenti e sviluppatori gestiscono plugin e dipendenze, integrandosi direttamente con luarocks
+
+**Neovim** è un progetto che non ha bisogno di presentazioni, fornisce un editor stabile e performante che può essere personalizzato per sviluppare praticamente tutti i linguaggi di programmazione. Il linguaggio utilizzato per la sua realizzazione (*lua*) lo rende portabile su più architetture ed estremamente veloce, l'uso di *lua* consente inoltre di iniettare blocchi di codice per modificarne le proprietà come aspetto, funzionalità, etc.
+
+**Rocks.nvim** al contrario è un progetto giovane ma in pieno sviluppo, il suo utilizzo si è rivelato stabile e conforme alle indicazioni contenute nella documentazione, le sue principali caratteristiche sono:
+
+* Interfaccia utente minimale e non intrusiva
+* Gestione automatica delle dipendenze e degli script di compilazione
+* Completamento dei comandi
+* Plugin forniti in versione binaria, senza bisogno quindi di compilazione, prelevati da luarocks.org
+* Modularità
+
+> [!NOTE]
+> Questo ultimo aspetto è molto interessante, è possibile partendo dal plugin principale rocks.nvim estenderne le funzionalità mediante dei plugin aggiuntivi che introducono nuove possibilità di configurazione e di installazione. La modularità inoltre consente di escludere dalla configurazione codice non utilizzato che potrebbe creare problemi o conflitti.
+
+## Aspetto e UI
