@@ -28,6 +28,20 @@ L'idea nasce dalla curiosità di sviluppare una configurazione di Neovim che non
 * Modularità
 
 > [!NOTE]
-> Questo ultimo aspetto è molto interessante, è possibile partendo dal plugin principale rocks.nvim estenderne le funzionalità mediante dei plugin aggiuntivi che introducono nuove possibilità di configurazione e di installazione. La modularità inoltre consente di escludere dalla configurazione codice non utilizzato che potrebbe creare problemi o conflitti.
+> Questo ultimo aspetto è molto interessante, è possibile partendo dal plugin principale *rocks.nvim* estenderne le funzionalità mediante dei plugin aggiuntivi che introducono nuove possibilità di configurazione e di installazione. La modularità consente inoltre di escludere dalla configurazione codice non utilizzato che potrebbe creare problemi o conflitti.
 
 ## Aspetto e UI
+
+L'editor fornisce una sola interfaccia basata sul tema [bamboo.nvim](https://github.com/ribru17/bamboo.nvim) tema sulle tonalità verde scuro, scritto in Lua con l'evidenziazione della sintassi di Tree-sitter e l'evidenziazione semantica di LSP, lo stile è stato applicato anche ai plugin aggiuntivi per uniformarli all'interfaccia.  
+È stato creato un set di colori per evidenziare il buffer markdown in `lua/plugins/bamboo.lua`, il set è stato creato con l'obiettivo di agevolare il riconoscimento dei marcatori senza però risultare invasivo.
+
+## Componenti aggiuntivi
+
+Sono stati integrati vari plugin per la gestione del flusso di lavoro, il flusso si compone principalmente di scrittura o modifica di documenti Markdown di conseguenza sono presenti strumenti per la gestione dei file, per la ricerca e sostituzione di parole o frasi, per la gestione dei file in un repository *Git* e altre utilità.
+
+## Markdown set
+
+Nella configurazione sono stati inseriti tutti i plugin disponibili in Neovim per la manipolazione e la visualizzazione di documenti markdown, i plugin sono stati accuratamente testati per funzionare con *rocks.nvim* e se non ancora disponibili in versione *luarocks* sono stati installati con con l'utilità aggiuntiva *rocks-git.nvim*.
+
+> [!NOTE]
+> Il plugin *markdown.nvim* è l'unico con un funzionamento parziale in quanto la chiave di attivazione **gs** per la modifica degli attributi in modalità NORMAL non viene riconosciuta dal server linguistico.
