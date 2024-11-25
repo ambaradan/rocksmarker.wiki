@@ -50,7 +50,7 @@ A big thank you goes to the developers of NvChad for the excellent code produced
 
 ## References
 
-[Neovim](https://neovim.io/) - built for users who want the best parts of Vim, and more
-[Rocks.nvim](https://github.com/nvim-neorocks/rocks.nvim) - a modern approach to Neovim plugin management
-[luarocks.org](https://luarocks.org/) - allows Lua modules to be created and installed as stand-alone packages
+[Neovim](https://neovim.io/) - built for users who want the best parts of Vim, and more  
+[Rocks.nvim](https://github.com/nvim-neorocks/rocks.nvim) - a modern approach to Neovim plugin management  
+[luarocks.org](https://luarocks.org/) - allows Lua modules to be created and installed as stand-alone packages  
 [NvChad](https://nvchad.com/) - excellent editor for code development, mainly *Lua* but easily extensible
