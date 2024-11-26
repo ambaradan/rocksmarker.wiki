@@ -1,4 +1,3 @@
-<!-- vale off -->
 # Rocksmarker - Neovim Markdown IDE
 
 ## Introduction
@@ -19,7 +18,7 @@ The idea arose from the curiosity to develop a Neovim configuration that is not 
 
 **Neovim** is a project that needs no introduction; it provides a stable, high-performance editor that can be customized to develop virtually any programming language. The language used to build it (*lua*) makes it portable to multiple architectures and extremely fast, the use of *lua* also allows blocks of code to be injected to change its properties such as appearance, functionality, etc.
 
-**Rocks.nvim** on the other hand is a young but growing project, its use has proved stable and in accordance with the directions in the documentation, its main features are:
+**Rocks.nvim** conversely is a young but growing project, its use has proved stable and in accordance with the directions in the documentation, its main features are:
 
 * Minimal and non-intrusive user interface
 * Automatic handling of dependencies and build scripts
